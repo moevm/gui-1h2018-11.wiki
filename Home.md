@@ -32,4 +32,4 @@ Letters and Numbers
 * Реализовать клиент-серверное взаимодействие
 * Разработать удобный графический интерфейс
 # Архитектура
-<img src="https://drive.google.com/open?id=1KNezDNZiNWypoI2FdOXL0SapKfJw61Oy">
+<img src="https://c.radikal.ru/c40/1803/e8/f335e8bb9d09.jpg">
